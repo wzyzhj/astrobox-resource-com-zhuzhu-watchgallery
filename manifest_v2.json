@@ -5,13 +5,12 @@
     "name": "腕上相册",
     "description": "把照片，戴在手腕上\n\n为小米 / 红米手表与手环打造的腕上相册快应用。\n\n## 功能\n- 手机选图一键传到手表，首页网格浏览\n- 看图：左右滑切换、单击呼出操作层、放大缩小看细节、单指拖动平移\n- 首页长按多选批量删除；手机端也能查看手表相册、删图\n\n## 适配机型（请下载对应机型的安装包）\nREDMI Watch 4 / 5（含 eSIM 版）/ 6\nXiaomi Watch S3 / S4 / S5\n小米手环 8 Pro / 9 Pro / 10 Pro / 10 / 11\n## 使用说明\n传图需配合安卓端「手表相册同步器」，安装后在小米运动健康里给本应用授权即可。暂不支持iOS\n同步器下载：https://github.com/wzyzhj/watch-gallery/releases/download/v1.3.2/watchgallery-companion-1.3.2.apk",
     "preview": [
-      "media/7639.png",
-      "media/7638.png",
-      "media/7637.png",
-      "media/7636.png"
+      "media/7686.webp",
+      "media/7684.webp",
+      "media/7687.webp"
     ],
     "icon": "media/7633.png",
-    "cover": "media/7640.png",
+    "cover": "media/7688.webp",
     "author": [
       {
         "name": "z_h_j",
